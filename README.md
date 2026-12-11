@@ -1,4 +1,4 @@
-# tiny-niri
+# tiny-kiri
 
 A lightweight, high-performance Wayland desktop environment and tiling compositor built on `wlroots` and GTK4. Designed for ultra-low memory footprint while delivering a complete, out-of-the-box desktop experience with integrated system panels, dynamic theming, and audio/network controls.
 
