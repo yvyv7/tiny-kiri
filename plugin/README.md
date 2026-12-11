@@ -1,0 +1,3 @@
+# cd ~/...
+# python3 ws_wallpaper_u.py ~/Pictures/wallpapers
+# python3 ws_wallpaper.py ~/Pictures/wallpapers
