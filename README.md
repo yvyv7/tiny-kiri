@@ -47,4 +47,7 @@ make -j$(nproc)
 
 
 <img width="1920" height="1200" alt="screenshot_20261211_180522" src="https://github.com/user-attachments/assets/3e655b78-e935-4610-a1e7-a48ffef22a7b" />
+
+<img width="1920" height="1200" alt="screenshot_20261212_011208" src="https://github.com/user-attachments/assets/7000d63d-1d12-4782-aea9-6bb22a414728" />
+
 <img width="1920" height="1200" alt="screenshot_20261211_025901" src="https://github.com/user-attachments/assets/df794293-7824-4840-82ed-3586a99fc476" />
