@@ -4,13 +4,32 @@ A lightweight, high-performance Wayland desktop environment and tiling composito
 
 ## Quick Start
 
-### 1. Install dependencies
+### 1. Install dependencies （Arch）
 sudo pacman -S --needed base-devel wlroots wayland wayland-protocols \
   pixman libxkbcommon libdrm cairo gdk-pixbuf2 gtk4 librsvg \
   dbus xorg-xwayland pipewire wireplumber playerctl \
   networkmanager bluez bluez-utils ffmpeg cava \
   xdg-desktop-portal xdg-desktop-portal-gtk kitty fcitx5 \
   ttf-jetbrains-mono-nerd noto-fonts-cjk noto-fonts-emoji
+
+### Debian / Ubuntu
+
+> **Note:** `tiny-kiri` requires **wlroots 0.20** (`libwlroots-0.20-dev`), which is available in Debian Testing/Sid and newer Ubuntu releases. On Debian 13 (Trixie) or Ubuntu 24.04 LTS, build and install `wlroots 0.20` from source first.
+
+```bash
+# 1. Core dependencies (required for compilation and runtime)
+sudo apt update
+sudo apt install -y build-essential pkg-config \
+  libwlroots-0.20-dev libwayland-dev wayland-protocols \
+  libpixman-1-dev libxkbcommon-dev libdrm-dev \
+  libcairo2-dev libgdk-pixbuf-2.0-dev libgtk-4-dev librsvg2-dev \
+  dbus xwayland
+
+# 2. Optional feature dependencies (audio, network, bluetooth, live wallpaper, lock wave, portal)
+sudo apt install -y pipewire wireplumber playerctl \
+  network-manager bluez \
+  ffmpeg cava xdg-desktop-portal xdg-desktop-portal-gtk \
+  kitty fcitx5 fonts-jetbrains-mono fonts-noto-cjk fonts-noto-color-emoji
 
 ### 2. Build
 make -j$(nproc)
