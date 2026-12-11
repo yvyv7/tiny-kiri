@@ -2,6 +2,8 @@
 
 A lightweight, high-performance Wayland desktop environment and tiling compositor built on `wlroots` and GTK4. Designed for ultra-low memory footprint while delivering a complete, out-of-the-box desktop experience with integrated system panels, dynamic theming, and audio/network controls.
 
+<img width="1920" height="1200" alt="screenshot_20261211_180432" src="https://github.com/user-attachments/assets/a2ee342c-996a-49a1-9081-ea9d04e1b6aa" />
+
 ## Quick Start
 
 ### 1. Install dependencies （Arch）
@@ -43,6 +45,6 @@ make -j$(nproc)
 ### 4. Load environment variables
 ...
 
-<img width="1920" height="1200" alt="screenshot_20261211_180432" src="https://github.com/user-attachments/assets/a2ee342c-996a-49a1-9081-ea9d04e1b6aa" />
+
 <img width="1920" height="1200" alt="screenshot_20261211_180522" src="https://github.com/user-attachments/assets/3e655b78-e935-4610-a1e7-a48ffef22a7b" />
 <img width="1920" height="1200" alt="screenshot_20261211_025901" src="https://github.com/user-attachments/assets/df794293-7824-4840-82ed-3586a99fc476" />
