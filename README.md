@@ -5,12 +5,14 @@ A lightweight, high-performance Wayland desktop environment and tiling composito
 ## Quick Start
 
 ### 1. Install dependencies （Arch）
+```
 sudo pacman -S --needed base-devel wlroots wayland wayland-protocols \
   pixman libxkbcommon libdrm cairo gdk-pixbuf2 gtk4 librsvg \
   dbus xorg-xwayland pipewire wireplumber playerctl \
   networkmanager bluez bluez-utils ffmpeg cava \
   xdg-desktop-portal xdg-desktop-portal-gtk kitty fcitx5 \
   ttf-jetbrains-mono-nerd noto-fonts-cjk noto-fonts-emoji
+```
 
 ### Debian / Ubuntu
 
