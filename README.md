@@ -30,7 +30,7 @@ sudo pacman -S --needed base-devel wlroots wayland wayland-protocols \
     network-manager bluez \
     ffmpeg cava xdg-desktop-portal xdg-desktop-portal-gtk \
     kitty fcitx5 fonts-jetbrains-mono fonts-noto-cjk fonts-noto-color-emoji
-  、、、
+  ```
 
 ### 2. Build
 make -j$(nproc)
